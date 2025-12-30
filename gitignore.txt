@@ -1,0 +1,6 @@
+.env
+sqlchat/
+data/
+my_windows_sql_adapter/
+__pycache__/
+*.venv
